@@ -1,0 +1,9 @@
+{
+  "name": "backstage",
+  "version": "0.1.0",
+  "description": "Teaches incident.io's agents to read the Backstage software catalog synced into incident.io: ownership, paging route, cross-references to ServiceNow, GitHub and PagerDuty, and catalog drift after an incident.",
+  "author": {
+    "name": "Chris Bell",
+    "email": "chris.bell@incident.io"
+  }
+}
