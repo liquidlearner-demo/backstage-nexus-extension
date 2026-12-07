@@ -16,7 +16,7 @@ Register it in incident.io under the name `backstage`.
 
 | Connection | Used by | In incident.io | In a coding agent |
 |---|---|---|---|
-| **incident.io catalog**: `catalog_entry_list`, `catalog_entry_show` on the Backstage Component, Group, System, Domain, Resource and User types | `backstage-catalog` | Built in. The types are created and kept current by the catalog importer's Backstage template, run against Backstage's `/api/catalog/entities/by-query` | The incident.io MCP server |
+| **incident.io catalog**: `catalog_entry_list`, `catalog_entry_show` on the Backstage Component, Group, System, Domain, Resource and User types | `backstage-catalog` | The agent's catalog tools. The types are created and kept current by the catalog importer's Backstage template, run against Backstage's `/api/catalog/entities/by-query`. Prerequisite: without catalog read access in the session, the skill reports every Backstage fact as unchecked | The incident.io MCP server |
 | **ServiceNow** (`get_ci`, `get_ci_owner`) | `backstage-catalog` (cross-reference, optional) | The ServiceNow MCP connector under Nexus → Extensions. Without it, the skill falls back to the synced ServiceNow Ci and ServiceNow Service catalog types | Not wired up |
 | **GitHub** | `backstage-catalog` (via the Component's `Repository` attribute) | The GitHub integration, which syncs the GitHub Repository catalog type | Not needed |
 
